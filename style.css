@@ -87,8 +87,8 @@ h1 {
 	}
 .infobox {
 
-  background: rgb(255,255,255);
-  background: linear-gradient(180deg, rgba(255,255,255,1) 0%, rgba(99,99,99,1) 8%, rgba(0,0,0,1) 84%);
+  background: #000000;
+  background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(89, 89, 89, 1) 99%);
   border-color: white;
   border-style: solid;
   padding:5px;
